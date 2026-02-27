@@ -1,0 +1,309 @@
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web&display=swap');
+
+:root {
+    --main-font: 'Titillium Web', sans-serif;
+    --button-front-color: #fff;
+    --color-primary: #03a9f4;
+}
+
+body {
+    font-family: var(--main-font);
+}
+
+.bb-3px-primary {
+    border-bottom: 3px solid var(--color-primary);
+}
+
+.color-primary {
+    color: var(--color-primary);
+}
+
+.navbar {
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+.navbar-brand {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.nav-link {
+    padding: 2px;
+    margin-right: 2px;
+    border-radius: 10px;
+}
+
+.nav-link:hover {
+    background-color: var(--color-primary);
+    color: var(--button-front-color);
+    font-weight: bold;
+}
+
+.nav-link.active {
+    background-color: var(--color-primary);
+    color: var(--button-front-color) !important;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+
+
+
+
+fieldset,
+legend {
+    all: revert;
+}
+
+.tabi {
+    color: black !important;
+    border: 1px solid rgba(0, 0, 0, 0.406) !important;
+    border-radius: 0px !important;
+    margin: 0px !important;
+    background-color: #f0f0f0 !important;
+    padding: 0px 10px 0px 10px !important;
+}
+
+.tabi.active {
+    color: black !important;
+    border: 1px solid rgba(0, 0, 0, 0.406) !important;
+    border-radius: 0px !important;
+    margin: 0px !important;
+    background-color: #f0f0f0 !important;
+    padding: 0px 10px 0px 10px !important;
+    border-bottom: 0px !important;
+    font-weight: bold;
+}
+
+.tabi.active:after {
+    content: " ▼";
+    color: var(--color-primary);
+}
+
+.dtbox,
+.dataTables_length,
+.dataTables_filter,
+.dataTables_info,
+.paginate_button {
+    font-size: 12px !important;
+}
+
+.dtbox .dataTables_length .form-select-sm {
+    font-size: 12px !important;
+}
+
+.dtbox .dataTables_filter .form-select-sm {
+    font-size: 12px !important;
+}
+
+.dtbox td {
+    padding: 2px !important;
+    border: 1px solid rgba(128, 128, 128, 0.204) !important;
+}
+
+.dtbox thead tr {
+    text-align: center !important;
+}
+
+a.disabled {
+    pointer-events: none;
+    cursor: default;
+}
+
+/*CheatSheet*/
+.font-1px {
+    font-size: 1px;
+}
+
+.font-2px {
+    font-size: 2px;
+}
+
+.font-3px {
+    font-size: 3px;
+}
+
+.font-4px {
+    font-size: 4px;
+}
+
+.font-5px {
+    font-size: 5px;
+}
+
+.font-6px {
+    font-size: 6px;
+}
+
+.font-7px {
+    font-size: 7px;
+}
+
+.font-8px {
+    font-size: 8px;
+}
+
+.font-9px {
+    font-size: 9px;
+}
+
+.font-10px {
+    font-size: 10px;
+}
+
+.font-11px {
+    font-size: 11px;
+}
+
+.font-12px {
+    font-size: 12px;
+}
+
+.font-13px {
+    font-size: 13px;
+}
+
+.font-14px {
+    font-size: 14px;
+}
+
+.font-15px {
+    font-size: 15px;
+}
+
+.font-16px {
+    font-size: 16px;
+}
+
+.font-17px {
+    font-size: 17px;
+}
+
+.font-18px {
+    font-size: 18px;
+}
+
+.font-19px {
+    font-size: 19px;
+}
+
+.font-20px {
+    font-size: 20px;
+}
+
+.font-21px {
+    font-size: 21px;
+}
+
+.font-22px {
+    font-size: 22px;
+}
+
+.font-23px {
+    font-size: 23px;
+}
+
+.font-24px {
+    font-size: 24px;
+}
+
+.font-25px {
+    font-size: 25px;
+}
+
+.font-26px {
+    font-size: 26px;
+}
+
+.font-27px {
+    font-size: 27px;
+}
+
+.font-28px {
+    font-size: 28px;
+}
+
+.font-29px {
+    font-size: 29px;
+}
+
+.font-30px {
+    font-size: 30px;
+}
+
+.font-31px {
+    font-size: 31px;
+}
+
+.font-32px {
+    font-size: 32px;
+}
+
+.font-33px {
+    font-size: 33px;
+}
+
+.font-34px {
+    font-size: 34px;
+}
+
+.font-35px {
+    font-size: 35px;
+}
+
+.font-36px {
+    font-size: 36px;
+}
+
+.font-37px {
+    font-size: 37px;
+}
+
+.font-38px {
+    font-size: 38px;
+}
+
+.font-39px {
+    font-size: 39px;
+}
+
+.font-40px {
+    font-size: 40px;
+}
+
+.font-41px {
+    font-size: 41px;
+}
+
+.font-42px {
+    font-size: 42px;
+}
+
+.font-43px {
+    font-size: 43px;
+}
+
+.font-44px {
+    font-size: 44px;
+}
+
+.font-45px {
+    font-size: 45px;
+}
+
+.font-46px {
+    font-size: 46px;
+}
+
+.font-47px {
+    font-size: 47px;
+}
+
+.font-48px {
+    font-size: 48px;
+}
+
+.font-49px {
+    font-size: 49px;
+}
